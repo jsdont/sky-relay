@@ -6,3 +6,4 @@
 *.uproject text eol=crlf
 *.md text
 
+*.blend binary
