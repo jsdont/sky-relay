@@ -11,6 +11,10 @@ A Windows platform game by Daniyal, built with Blueprints in Unreal Engine 5.7. 
 | Full campaign gameplay | [The Ascent video](https://github.com/jsdont/sky-relay/releases/download/v2.0/SkyRelay-Campaign.mp4) |
 | Both new levels | [Eclipse and The Sunworks video](https://github.com/jsdont/sky-relay/releases/download/v2.0/SkyRelay-Final-Gameplay.mp4) |
 
+The campaign video follows The Ascent through the arena and vault. In the second video, Eclipse starts at **0:00** and The Sunworks starts at **1:03**.
+
+![The courier overlooking the Sunworks armillary on the main menu](docs/menu.png)
+
 ### Play on Windows
 
 Extract the **whole** Windows ZIP. Open the Windows folder and run **SkyRelay.exe**. The game does not require the editor. If Windows reports a missing Visual C++ runtime, install the included `vc_redist.x64.exe` and retry.
@@ -42,7 +46,7 @@ A fixed side view looks across inverted temples, waterfalls that flow upward and
 1. **First Shadow** teaches the jump distance across rising platforms.
 2. **Twin Orbits** splits the route. Risk the upper ledges for coins or drop for an extra life.
 3. **Red Transit** pairs a one-hit shield with patrolling Sun Hawks and hot strips.
-4. **Broken Arc** places a checkpoint before the chasm. The video shows a fall and recovery.
+4. **Broken Arc** places a checkpoint before the chasm. Use it to resume the course after a fall.
 5. **Vanishing Line** pairs an eight-second speed boost with a ten-second bridge and enemies.
 6. **Rising Sun** combines gaps and heat on the approach to the sun seal.
 
@@ -75,8 +79,6 @@ Open `SkyRelay.uproject` in Unreal Engine 5.7 and press Play. No C++ compilation
 The campaign, Eclipse and The Sunworks share the same courier, patrolling Sun Hawks and temple architecture. The courier wears a solar crest that follows the head and a winged ornament attached to the spine. The Sun Hawk turns toward the player while patrolling. Its damage check uses distance to its core. In the museum, a ring of light turns behind a brass armillary sphere. In the arena, the Sol Warden’s moving body and its colour-changing eye share the same pivot.
 
 Editable Blender models are in [ArtSource](ArtSource). SolarWorkshop contains the armillary, column, broken pillar, olive tree and planter. Sentinel contains the Sun Hawk. Sunwing-Editor contains the winged ornament. Isles contains the floating island and cypress. SolWarden contains the boss body. The eye is a separate component of BP_Warden in Unreal. The game loads imported meshes from the Unreal Content folder.
-
-Both videos show scripted playthroughs recorded in Unreal at 30 fps. The game’s sound effects and music are synchronized to the event log. The campaign recording has chapters for all 15 sections, a checkpoint recovery, the arena, the vault and the ending. Normal play uses manual controls.
 
 ## Credits
 
