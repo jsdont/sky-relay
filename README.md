@@ -8,7 +8,7 @@ A Windows platform game by Daniyal, built with Blueprints in Unreal Engine 5.7. 
 | --- | --- |
 | Playable Windows x64 build | [Windows ZIP](https://github.com/jsdont/sky-relay/releases/download/v2.0/SkyRelay-Windows.zip) |
 | Editable Unreal project | [Source ZIP](https://github.com/jsdont/sky-relay/releases/download/v2.0/SkyRelay-Source.zip) or clone this repository |
-| Full campaign gameplay | [Endterm video](https://github.com/jsdont/sky-relay/releases/download/v2.0/SkyRelay-Campaign.mp4) |
+| Full campaign gameplay | [The Ascent video](https://github.com/jsdont/sky-relay/releases/download/v2.0/SkyRelay-Campaign.mp4) |
 | Both new levels | [Eclipse and The Sunworks video](https://github.com/jsdont/sky-relay/releases/download/v2.0/SkyRelay-Final-Gameplay.mp4) |
 
 ### Play on Windows
@@ -22,6 +22,16 @@ Click a journey or use its shortcut. **Space** jumps and **M** returns to the ma
 | Enter or 1 | The Ascent | WASD and mouse. Cross 15 sections, strike the exposed Sol Warden with F, then claim the sun in the vault. |
 | 2 | Eclipse | A and D. Move right, jump at the cyan diamonds and reach the sun seal. |
 | 3 | The Sunworks | WASD and mouse. Follow the gold arrows, touch the exhibits and read the credits at the far end. |
+
+## The Ascent · Campaign
+
+![The opening climb past the waterfalls](docs/ascent.jpg)
+
+Follow the gold arrows across 15 sections of floating ruins. The new limestone paths and sandstone steps keep their original jump distances. Watch for the moving Sunboat, the drawbridge and the temporary Echo Span. Choose between the stairs and the jumping route at Twin Stairs. The four checkpoint beacons save your position and collected items for the current run.
+
+![The winged Sol Warden in the arena](docs/warden.jpg)
+
+In the arena, step out of the red circle or lane before it flashes. The Warden's eye turns cyan after impact. Move within five metres and press **F** once per opening. Five successful hits unlock the vault. Collect the optional coins around the gallery and touch the sun at the centre to finish.
 
 ## Eclipse · Upside Down
 
@@ -56,17 +66,17 @@ Open `SkyRelay.uproject` in Unreal Engine 5.7 and press Play. No C++ compilation
 | Feature | Source assets |
 | --- | --- |
 | Menu, player, inventory and respawn | L_Menu, BP_Panel, BP_Runner, BP_State |
-| Campaign | L_Run, L_Arena, L_Vault |
+| Campaign | L_Run, L_Arena, L_Vault, BP_Warden, BP_Sun, BP_Ferry, BP_Echo |
 | Eclipse | L_Mirror, BP_Profile, BP_SunSeal, M_Eclipse, M_Updraft |
 | Museum | L_Museum, BP_Curator, BP_SkyDial, BP_SolarClock, M_Exhibit |
 | Courier and Sun Hawk | BP_DawnCourier, BP_SunHawk, Courier, Sanctuary |
 | Shared actors | BP_Collectible and its children, BP_Spawner, BP_Enemy, BP_Hazard, BP_Checkpoint, BP_Echo, BP_Gate, BP_Bridge, BP_SplineBall, BP_Crate |
 
-The two additional levels share a new set of costumes and props. The courier wears a solar crest that follows the head and a winged ornament attached to the spine. The Sun Hawk turns toward the player while patrolling. Its damage check uses distance to its core. In the museum, a ring of light turns behind a brass armillary sphere. The Ascent retains the original character and enemy art.
+The campaign, Eclipse and The Sunworks share the same courier, patrolling Sun Hawks and temple architecture. The courier wears a solar crest that follows the head and a winged ornament attached to the spine. The Sun Hawk turns toward the player while patrolling. Its damage check uses distance to its core. In the museum, a ring of light turns behind a brass armillary sphere. In the arena, the Sol Warden’s moving body and its colour-changing eye share the same pivot.
 
-Editable Blender models are in [ArtSource](ArtSource). SolarWorkshop contains the armillary, column, broken pillar, olive tree and planter. Sentinel contains the Sun Hawk. Sunwing-Editor contains the winged ornament. The game loads imported meshes from the Unreal Content folder.
+Editable Blender models are in [ArtSource](ArtSource). SolarWorkshop contains the armillary, column, broken pillar, olive tree and planter. Sentinel contains the Sun Hawk. Sunwing-Editor contains the winged ornament. Isles contains the floating island and cypress. SolWarden contains the boss body. The eye is a separate component of BP_Warden in Unreal. The game loads imported meshes from the Unreal Content folder.
 
-The videos show scripted playthroughs in Unreal. The recording uses the game's sounds synchronized to its event log. The campaign video is the original Endterm recording, so its menu predates the two additions. Normal play uses manual controls.
+Both videos show scripted playthroughs recorded in Unreal at 30 fps. The game’s sound effects and music are synchronized to the event log. The campaign recording has chapters for all 15 sections, a checkpoint recovery, the arena, the vault and the ending. Normal play uses manual controls.
 
 ## Credits
 
@@ -78,6 +88,6 @@ The following [Poly Haven textures use CC0](https://polyhaven.com/license). The 
 
 | Surface | Artist | Source |
 | --- | --- | --- |
-| Pale gallery floor | Rob Tuytel | [Floor Tiles 04](https://polyhaven.com/a/floor_tiles_04) |
-| Dark platform paving | Christopher Melani | [Stone Tiles](https://polyhaven.com/a/stone_tiles) |
-| Sandstone columns and ruins | Rob Tuytel | [Large Sandstone Blocks 01](https://polyhaven.com/a/large_sandstone_blocks_01) |
+| Pale paths and gallery floors | Rob Tuytel | [Floor Tiles 04](https://polyhaven.com/a/floor_tiles_04) |
+| Turquoise and dark paving | Christopher Melani | [Stone Tiles](https://polyhaven.com/a/stone_tiles) |
+| Sandstone steps, columns and ruins | Rob Tuytel | [Large Sandstone Blocks 01](https://polyhaven.com/a/large_sandstone_blocks_01) |
